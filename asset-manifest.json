@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/engineering-binder-comments/static/css/main.8f4229de.css",
+    "main.js": "/engineering-binder-comments/static/js/main.104a074b.js",
+    "static/js/453.c17953e6.chunk.js": "/engineering-binder-comments/static/js/453.c17953e6.chunk.js",
+    "index.html": "/engineering-binder-comments/index.html",
+    "main.8f4229de.css.map": "/engineering-binder-comments/static/css/main.8f4229de.css.map",
+    "main.104a074b.js.map": "/engineering-binder-comments/static/js/main.104a074b.js.map",
+    "453.c17953e6.chunk.js.map": "/engineering-binder-comments/static/js/453.c17953e6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8f4229de.css",
+    "static/js/main.104a074b.js"
+  ]
+}
